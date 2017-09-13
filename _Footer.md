@@ -1,1 +1,0 @@
-# 1.1 DESCRIÇÃO DO CASO DE USO
